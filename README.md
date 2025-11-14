@@ -15,3 +15,18 @@ As mentioned, this is a react project. Below is the full list of frameworks and 
 |typescript | 5.9|
 
 It is worth noting that this project is bootstrapped using ```npx craete-react-router@latest``` command.
+
+## How to run?
+### Development
+#### Setting up the server(database)
+* Open the command prompt and navigate to ```$project/database``` folder.
+* Execute the command ```node server.js```
+#### Setting up the Client(UI)
+* Navigate to the root of the project dir.
+* Build the project using
+    ```npm run build``` 
+    command
+* Start the development server
+    ```npm run dev```
+### Production
+***Not ready yet***
