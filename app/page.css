@@ -1,0 +1,28 @@
+.header-container {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    background-color: #f5f5f5;
+    padding: 20px;
+    text-align: center;
+}
+
+.user-container {
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.footer-container {
+    background-color: #f5f5f5;
+    padding: 10px;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+.page-container {
+    display: flex;
+    flex-direction: column;
+}
